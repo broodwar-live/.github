@@ -6,8 +6,8 @@ Open-source tools and research for StarCraft: Brood War competitive play. Built 
 
 | Repository | Description |
 |---|---|
-| [broodwar](https://github.com/broodwar-live/broodwar) | Community platform — player stats, match history, live streams, balance analytics |
-| [replay-parser](https://github.com/broodwar-live/replay-parser) | Rust replay (.rep) parser with WASM and Elixir NIF bindings |
+| [broodwar.live](https://github.com/broodwar-live/broodwar.live) | Community platform — player stats, match history, live streams, balance analytics |
+| [bw-engine](https://github.com/broodwar-live/bw-engine) | Rust replay (.rep) parser with WASM and Elixir NIF bindings |
 | [alphacraft](https://github.com/broodwar-live/alphacraft) | Machine learning agent trained to play BW at a competitive level |
 | [assets-pipeline](https://github.com/broodwar-live/assets-pipeline) | BW asset extraction — CASC/MPQ to GRP to animated APNG |
 | [openbw](https://github.com/broodwar-live/openbw) | Fork of OpenBW — free, open-source Brood War engine |
