@@ -1,3 +1,5 @@
+🌏 [한국어](README.ko.md)
+
 # broodwar.live
 
 Open-source tools and research for StarCraft: Brood War competitive play. Built by fans, for fans.
